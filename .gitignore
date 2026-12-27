@@ -1,0 +1,6 @@
+data/raw/*.csv
+data/raw/*.json
+results/cleaned_delivered_*.csv
+results/linked_refunds_since_launch.csv
+__pycache__/
+.venv/
