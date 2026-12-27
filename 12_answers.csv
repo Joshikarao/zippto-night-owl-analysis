@@ -1,0 +1,13 @@
+question,answer,result,method
+1,"Delivered orders after cleaning, all 16 weeks",316981,"Deduplicate by order_id, exclude test orders, retain DELIVERED status."
+2,Net GMV by city since launch (INR),"{""Bengaluru"": 32123771.74, ""Mumbai"": 29164027.49, ""Gurugram"": 17017372.66, ""Hyderabad"": 16815852.52}",Delivered GMV minus linked refund GMV; cities standardized.
+3,Night orders as share of delivered orders since launch (%),16.89,Night = 00:00–03:59 IST.
+4,Average order value: night / day (INR),475.08 / 575.30,Mean delivered-order GMV.
+5,On-time %: night / day,80.31% / 66.58%,Delivered minutes <= promised minutes.
+6,Contribution margin/order: night / day (INR),-24.36 / 94.88,"22%*(GMV-discount-linked refunds)+delivery fee-rider-packaging; night also absorbs all 16 enabled stores × 56 nights × ₹2,300, including zero-order store-nights."
+7,City with most negative night contribution margin/order,Hyderabad (₹-54.67),Fixed night store costs allocated across each city's enabled store-nights.
+8,Night repeat rate (%),85.72,Customers with 2+ night orders / customers with at least 1 night order.
+9,Refund rate: night / day,2.72% / 1.81%,Refunded GMV / original delivered GMV; refund rows linked using -R order ID suffix.
+10,Duplicate order rows removed,3702,One record retained per duplicate order_id after verifying business fields and normalized timestamps match.
+11,Raw rows stamped UTC,102224,Raw created_at strings ending in Z; before deduplication.
+12,Night orders per assigned user: free / control; lift,0.7467 / 0.6501; 14.85%,"All assigned users included, including users with zero night orders."

@@ -1,0 +1,25 @@
+metric,value
+raw_order_rows,340249
+duplicate_order_rows_removed,3702
+raw_utc_rows,102224
+cleaned_delivered_orders_all_weeks,316981
+since_launch_delivered_orders,173726
+night_orders_since_launch,29343
+night_order_share_pct,16.890390615106547
+night_aov_inr,475.07597246361996
+day_aov_inr,575.3007707278558
+night_on_time_pct,80.31216985311659
+day_on_time_pct,66.58401612378188
+night_contribution_margin_per_order_inr,-24.363325195106153
+day_contribution_margin_per_order_inr,94.88292634312904
+night_store_cost_total_inr,2060800.0
+night_repeat_rate_pct,85.71587867975022
+night_refund_rate_pct,2.718752410706824
+day_refund_rate_pct,1.8103980846462955
+experiment_free_delivery_orders_per_user,0.74670584889563
+experiment_control_orders_per_user,0.6501291742416994
+experiment_lift_pct,14.854997818945147
+experiment_difference_ci95,"[0.06696001601422705, 0.12619333329363416]"
+experiment_welch_pvalue,1.6609750493178342e-10
+net_gmv_by_city_inr,"{""Bengaluru"": 32123771.74, ""Mumbai"": 29164027.49, ""Gurugram"": 17017372.66, ""Hyderabad"": 16815852.52}"
+night_cm_by_city_inr,"{""Bengaluru"": -4.6924387288977165, ""Gurugram"": -53.487669784309986, ""Hyderabad"": -54.673071803991306, ""Mumbai"": -12.339003098183438}"

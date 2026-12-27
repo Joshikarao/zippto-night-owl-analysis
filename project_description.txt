@@ -1,0 +1,3 @@
+Zippto Night Owl analyzes 16 weeks of grocery-delivery data to evaluate the economics of midnight-to-4 AM operations.
+The project cleans duplicate orders, mixed UTC/IST timestamps, city aliases and linked refunds, then answers 12 business questions using Python and SQL.
+It evaluates the free-delivery experiment, builds a business dashboard, and recommends targeted operational improvements before scaling.
