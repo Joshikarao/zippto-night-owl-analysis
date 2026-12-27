@@ -4,8 +4,8 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-ROOT = Path(__file__).resolve().parents[1]
-R = ROOT / "results"
+ROOT = Path(__file__).resolve().parent
+R = ROOT
 st.set_page_config(page_title="Zippto Night Owl", layout="wide")
 st.title("Zippto Night Owl | Night Delivery Performance")
 st.caption("Analysis window: 28 Sep–22 Nov 2026 IST. All values are based on cleaned, delivered orders.")
